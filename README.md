@@ -175,5 +175,5 @@ Before launching into production, replace the following placeholder items:
 
 ---
 > Last updated: 26 Dec 2026
-> Status: Open for improvements.
+> Status: Maintained alongside coursework.
 > Focus: Clean code & clear docs.
